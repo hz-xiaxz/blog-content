@@ -7,7 +7,7 @@
   license: licenses.cc-by-nc-sa,
 )
 
-#import "@preview/physica:0.9.6": *
+#import "@preview/physica:0.9.8": *
 #import "@preview/fletcher:0.5.3" as fletcher: diagram, node, edge
 #import "@preview/theorion:0.4.1": *
 #set text(lang: "en")

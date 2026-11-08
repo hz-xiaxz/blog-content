@@ -1,5 +1,5 @@
 #import "/typ/templates/blog.typ": *
-#import "@preview/physica:0.9.6": *
+#import "@preview/physica:0.9.8": *
 #import "@preview/theorion:0.4.1":*
 #show: show-theorion
 #show link: underline

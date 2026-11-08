@@ -1,4 +1,4 @@
-#import "@preview/physica:0.9.6": *
+#import "@preview/physica:0.9.8": *
 #import "@preview/theorion:0.4.1":*
 #show: show-theorion
 #show link: underline
@@ -140,8 +140,8 @@ $
 ]
 
 $
-  (diff hat(d))/(diff k_x) &= Delta/(abs(d)) vec(-lambda_s, 0, lambda_s^2 k_x)\
-  (diff hat(d))/(diff k_y) &= Delta/(abs(d)) vec(0, -lambda_s, lambda_s^2 k_y)\
+  (partial hat(d))/(partial k_x) &= Delta/(abs(d)) vec(-lambda_s, 0, lambda_s^2 k_x)\
+  (partial hat(d))/(partial k_y) &= Delta/(abs(d)) vec(0, -lambda_s, lambda_s^2 k_y)\
 $
 
 Thus

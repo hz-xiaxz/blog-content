@@ -1,5 +1,5 @@
 #import "/typ/templates/blog.typ": *
-#import "@preview/physica:0.9.6": *
+#import "@preview/physica:0.9.8": *
 #import "@preview/theorion:0.4.1": *
 #import cosmos.fancy: *
 #show: show-theorion
@@ -136,10 +136,10 @@ That tells us, the total spin of *each site* is a good quantum number.
 == Subspaces
 With the conserved onsite total spin quantum number, we can divide the onsite Hilbert space into different subspaces.
 
-#let ot = $times.circle$
-#let oplus = $plus.circle$
+#let ot = $times.o$
+#let oplus = $plus.o$
 $
-  1/2 times.circle 1/2 ot 1/2 = 3/2 oplus 1/2 oplus 1/2
+  1/2 times.o 1/2 ot 1/2 = 3/2 oplus 1/2 oplus 1/2
 $
 
 == $tau_i$ as Pauli matrices

@@ -1,7 +1,7 @@
 
 #import "/typ/templates/blog.typ": *
 #import "@preview/theorion:0.4.1":*
-#import "@preview/physica:0.9.6":*
+#import "@preview/physica:0.9.8":*
 #show: show-theorion
 #show link: underline
 #show: main.with(

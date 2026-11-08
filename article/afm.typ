@@ -1,6 +1,6 @@
 #import "/typ/templates/blog.typ": *
 #show link:underline
-#import "@preview/physica:0.9.6":*
+#import "@preview/physica:0.9.8":*
 #import "@preview/theorion:0.4.1":*
 #set math.equation(numbering: "(1)")
 #import "@preview/fletcher:0.5.8" as fletcher: diagram, node, edge
@@ -55,7 +55,7 @@ Oh now it can be found in the table with $j_1= 1$ and $j_2 = 1/2$, and $j_1=0$, 
 
 #let upa = $scripts(arrow.t)$
 #let downa = $scripts(arrow.b)$
-#let ox = $times.circle$
+#let ox = $times.o$
 $
   j_1 =1, j_2  &=1/2 "case" ket(j m)\
 
@@ -84,12 +84,12 @@ $
 
 So the ground state is
 $
-  ket(Phi^((1))_("MG")) = times.circle.big_(i=1)^N 1/sqrt(2) (ket(upa_(2i-1) downa_(2i)) - ket(downa_(2i-1) upa_(2i)) )
+  ket(Phi^((1))_("MG")) = times.o.big_(i=1)^N 1/sqrt(2) (ket(upa_(2i-1) downa_(2i)) - ket(downa_(2i-1) upa_(2i)) )
 $
 
 Applying spin inversion symmetry
 $
-  ket(Phi^((2))_("MG")) = times.circle.big_(i=1)^N 1/sqrt(2) (ket(upa_(2i) downa_(2i+1)) - ket(downa_(2i) upa_(2i+1 )) )
+  ket(Phi^((2))_("MG")) = times.o.big_(i=1)^N 1/sqrt(2) (ket(upa_(2i) downa_(2i+1)) - ket(downa_(2i) upa_(2i+1 )) )
 $
 
 == Translation symmetry breaking in each GS
@@ -131,7 +131,7 @@ onsite $P_j = ket(+)bra(upa^l_j upa^r_j) + ket(0)(bra(upa^l_j downa^r_j)+bra(dow
 
 The AKLT wavefunction:
 $
-  ket(Phi_("AKLT")) = times.circle.big_(j=1)^N P_j times.circle.big_(i=1)^N 1/sqrt(2) (ket(upa^l_(i) downa^r_(i+1)) - ket(downa^r_(i) upa^l_(i+1)) )\
+  ket(Phi_("AKLT")) = times.o.big_(j=1)^N P_j times.o.big_(i=1)^N 1/sqrt(2) (ket(upa^l_(i) downa^r_(i+1)) - ket(downa^r_(i) upa^l_(i+1)) )\
 $
 
 This is a #emph[VBS] state, however existing in spin-1 system, and exactly solvable.

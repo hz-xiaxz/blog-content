@@ -1,5 +1,5 @@
 #import "/typ/templates/blog.typ": *
-#import "@preview/physica:0.9.6": *
+#import "@preview/physica:0.9.8": *
 #import "@preview/theorion:0.4.1":*
 #set heading(numbering: "1.1")
 #show: show-theorion
@@ -116,18 +116,18 @@ For a whole pure state $ket(psi_(A B))$, different trace basis will give differe
 
 The proof in the book seems a bit ad hoc, I copy and paste my previous note here:
 #definition[
-  $ ket(psi) = sum_(i=1)^(min(D_A, D_B)) sqrt(lambda_i) ket(i_A) times.circle ket(i_B) $
+  $ ket(psi) = sum_(i=1)^(min(D_A, D_B)) sqrt(lambda_i) ket(i_A) times.o ket(i_B) $
 
   $ lambda_i>=0 quad sum_i lambda_i=1 $
 ]
 
 
 #proof[
-  Write $ket(psi) = sum_(i, mu) psi_(i, mu) ket(i)_A times.circle ket(mu)_B$, define $ket(overline(i))_B = sum_mu psi_(i, mu) ket(mu)_B$
+  Write $ket(psi) = sum_(i, mu) psi_(i, mu) ket(i)_A times.o ket(mu)_B$, define $ket(overline(i))_B = sum_mu psi_(i, mu) ket(mu)_B$
 
-  Define $rho_A = sum_i P_i ket(i)_A times.circle bra(i)_A$
+  Define $rho_A = sum_i P_i ket(i)_A times.o bra(i)_A$
   $
-    rho_A &=sum_(i j) Tr_B (ket(i)_A times.circle ket(overline(i))_B) (bra(j)_A times.circle bra(overline(j))_B)\
+    rho_A &=sum_(i j) op("Tr")_B (ket(i)_A times.o ket(overline(i))_B) (bra(j)_A times.o bra(overline(j))_B)\
           &=sum_(i j) braket(overline(j), overline(i))_B ket(i)_A bra(j)_A\
           &= sum_i P_i ket(i)_A bra(i)_A
   $
@@ -143,7 +143,7 @@ The proof in the book seems a bit ad hoc, I copy and paste my previous note here
 We didn't constrain basis $ket(psi_(A B))$ before, but in the context of schmidt decomposition, we can always find a basis $ket(u_i)_A$, $ket(v_i)_B$ such that they are orthonormal 
 #theorem[
   A state has no correlation iff
-  1. $ket(psi_(A B)) = ket(psi_A) times.circle ket(psi_B)$, or
+  1. $ket(psi_(A B)) = ket(psi_A) times.o ket(psi_B)$, or
   2. $forall O_A, O_B, C(O_A,O_B) =0$
 ]
 
@@ -159,7 +159,7 @@ Schmidt decomposition gives a criterion of entanglement:
 #definition[
   A mixed state $rho_(A B)$ is seperable iff it can be written as
   $
-    rho_(A B) = sum_i p_i rho_A^(i) times.circle rho_B^(i)
+    rho_(A B) = sum_i p_i rho_A^(i) times.o rho_B^(i)
   $
   with $p_i>=0$, $sum_i p_i=1$
 ]
@@ -305,7 +305,7 @@ $
 $
 
 
-#let tensor = $times.circle$
+#let tensor = $times.o$
 #let implies = $arrow.r$
 
 
